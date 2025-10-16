@@ -1,0 +1,58 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1b1b1b);
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 { margin: 25px 0; color: #f8c200; font-size: 2em; }
+
+nav { background: #222; padding: 15px; margin-bottom: 30px; }
+nav a { text-decoration: none; color: #fff; margin: 0 10px; font-weight: bold; }
+nav a:hover { color: #f8c200; }
+
+p { font-size: 16px; margin-bottom: 30px; }
+
+.social { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; padding: 15px; }
+
+.carte-info {
+    background: #1f1f1f;
+    border-radius: 12px;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+}
+.carte-info img { width: 50px; height: 50px; border-radius: 50%; margin-bottom: 15px; }
+.carte-info a { color: #f8c200; font-weight: bold; font-size: 16px; display: block; margin-top: 10px; }
+
+.carte-info img[alt="Logo YouTube"] { width: 80px; height: auto; }
+
+@media screen and (min-width: 480px) {
+    .carte-info { width: 200px; }
+    .social { gap: 25px; padding: 18px; }
+    h1 { font-size: 2.2em; }
+    p { font-size: 17px; }
+}
+
+@media screen and (min-width: 768px) {
+    .carte-info { width: 220px; }
+    .social { gap: 30px; padding: 20px; }
+    h1 { font-size: 2.5em; }
+    p { font-size: 18px; }
+}
+
+@media screen and (min-width: 1024px) {
+    .carte-info { width: 250px; }
+    .social { gap: 35px; padding: 25px; }
+    h1 { font-size: 2.8em; }
+    p { font-size: 19px; }
+}
+
+@media screen and (min-width: 1440px) {
+    .carte-info { width: 280px; }
+    .social { gap: 40px; padding: 30px; }
+    h1 { font-size: 3em; }
+    p { font-size: 20px; }
+}

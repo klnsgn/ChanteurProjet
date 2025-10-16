@@ -1,0 +1,68 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1b1b1b);
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 30px;
+    color: #f8c200;
+    font-size: 2em;
+    border-bottom: 3px solid #f8c200;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+    margin: 20px 0;
+}
+nav a {
+    text-decoration: none;
+    color: #fff;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav a:hover { color: #f8c200; }
+
+p {
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.image-timal {
+    margin-top: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+    width: 200px;
+}
+.image-timal:hover { transform: scale(1.03); }
+
+@media screen and (min-width: 480px) {
+    .image-timal { width: 250px; }
+    h1 { font-size: 2.2em; }
+    p { font-size: 17px; }
+}
+
+@media screen and (min-width: 768px) {
+    .image-timal { width: 300px; }
+    h1 { font-size: 2.5em; }
+    p { font-size: 18px; }
+}
+
+@media screen and (min-width: 1024px) {
+    .image-timal { width: 350px; }
+    h1 { font-size: 2.8em; }
+    p { font-size: 19px; }
+}
+
+@media screen and (min-width: 1440px) {
+    .image-timal { width: 400px; }
+    h1 { font-size: 3em; }
+    p { font-size: 20px; }
+}

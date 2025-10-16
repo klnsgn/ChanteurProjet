@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0d0d0d, #1e1e1e);
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+h1 { text-align: center; margin: 25px 0; color: #f8c200; font-size: 2em; }
+
+nav {
+    background: #1c1c1c;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #f8c200;
+}
+nav a { text-decoration: none; color: #fff; margin: 0 10px; font-weight: bold; }
+nav a:hover { color: #f8c200; }
+
+.albums {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.carte-album {
+    background: #242424;
+    border-radius: 15px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+}
+.carte-album img { width: 100%; height: auto; border-radius: 12px; margin-bottom: 15px; }
+
+.bas-image { margin: 40px auto; text-align: center; }
+.bas-image img { width: 180px; border-radius: 15px; }
+
+@media screen and (min-width: 480px) {
+    .carte-album { width: 220px; }
+    .albums { gap: 25px; padding: 35px; }
+    .bas-image img { width: 220px; }
+    h1 { font-size: 2.2em; }
+}
+
+@media screen and (min-width: 768px) {
+    .carte-album { width: 250px; }
+    .albums { gap: 30px; padding: 40px; }
+    .bas-image img { width: 250px; }
+    h1 { font-size: 2.5em; }
+}
+
+@media screen and (min-width: 1024px) {
+    .carte-album { width: 280px; }
+    .albums { gap: 35px; padding: 45px; }
+    .bas-image img { width: 300px; }
+    h1 { font-size: 2.8em; }
+}
+
+@media screen and (min-width: 1440px) {
+    .carte-album { width: 300px; }
+    .albums { gap: 40px; padding: 50px; }
+    .bas-image img { width: 350px; }
+    h1 { font-size: 3em; }
+}
